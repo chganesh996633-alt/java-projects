@@ -6,7 +6,6 @@ public class NumberGuess {
     Scanner in=new Scanner(System.in);
     int k=in.nextInt();
     
-    
         Random random=new Random();
         System.out.println("You hava the "+ k +" Guessess ! ");
         for(int i=1; i<=k;i++){
